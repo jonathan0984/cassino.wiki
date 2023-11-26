@@ -1,0 +1,1 @@
+# Wiki do Cassino Bem vindo ao Wiki do Cassino! Este wiki fornece informações e documentação relacionadas ao desenvolvimento, operação e gerenciamento de cassinos online. ## Índice 1. [Introdução](#introdução) 2. [Primeiros passos](#primeiros passos) - [Pré-requisitos](#pré-requisitos) - [
